@@ -1,0 +1,21 @@
+Какой пилот лучше остальных на уличных трассах?
+
+1. **Juan Fangio** – Average finish: 4.6 (5 races, 2 wins)
+2. **Jackie Stewart** – Average finish: 5.25 (8 races, 3 wins)
+3. **Jody Scheckter** – Average finish: 5.5 (12 races, 2 wins)
+4. **Lewis Hamilton** – Average finish: 5.68 (63 races, 10 wins)
+5. **Sebastian Vettel** – Average finish: 5.98 (51 races, 12 wins)
+
+**Note:** The analysis includes circuits classified as street circuits (e.g., Monaco, Singapore, Baku, Melbourne, Detroit, Las Vegas, etc.) and considers only finished races where the final position is recorded.
+
+**Final Answer:**  
+Согласно данным, лучшим пилотом на уличных трассах по среднему финишному положению является **Хуан Фанхио** (средний финиш — 4.6). Однако среди современных гонщиков выделяются **Льюис Хэмилтон** (средний финиш — 5.68, 10 побед) и **Себастьян Феттель** (средний финиш — 5.98, 12 побед).
+
+"Сколько раз Хэмилтон побеждал дома?"
+
+**Final Answer:** Хэмилтон побеждал дома (на Гран-при Великобритании) 9 раз.
+
+Какая команда доминировала в 2000-е годы?
+
+Ferrari доминировала в 2000-е годы, набрав 15 776 очков и одержав 754 победы. Это значительно больше, чем у ближайших конкурентов — McLaren (11 433 очка, 374 победы) и Renault (7 317 очков, 225 побед).
+

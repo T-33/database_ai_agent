@@ -1,0 +1,67 @@
+Какой пилот лучше остальных на уличных трассах?
+
+1. **Juan Fangio** – Average finish: 4.6 (5 races, 2 wins)
+2. **Jackie Stewart** – Average finish: 5.25 (8 races, 3 wins)
+3. **Jody Scheckter** – Average finish: 5.5 (12 races, 2 wins)
+4. **Lewis Hamilton** – Average finish: 5.68 (63 races, 10 wins)
+5. **Sebastian Vettel** – Average finish: 5.98 (51 races, 12 wins)
+
+**Note:** The analysis includes circuits classified as street circuits (e.g., Monaco, Singapore, Baku, Melbourne, Detroit, Las Vegas, etc.) and considers only finished races where the final position is recorded.
+
+**Final Answer:**  
+Согласно данным, лучшим пилотом на уличных трассах по среднему финишному положению является **Хуан Фанхио** (средний финиш — 4.6). Однако среди современных гонщиков выделяются **Льюис Хэмилтон** (средний финиш — 5.68, 10 побед) и **Себастьян Феттель** (средний финиш — 5.98, 12 побед).
+
+"Сколько раз Хэмилтон побеждал дома?"
+
+**Final Answer:** Хэмилтон побеждал дома (на Гран-при Великобритании) 9 раз.
+
+Какая команда доминировала в 2000-е годы?
+
+Ferrari доминировала в 2000-е годы, набрав 15 776 очков и одержав 754 победы. Это значительно больше, чем у ближайших конкурентов — McLaren (11 433 очка, 374 победы) и Renault (7 317 очков, 225 побед).
+
+Покажи все победы Феррари в Европе за 2010-2020 годы
+
+Based on the query results, Ferrari achieved 13 victories in Europe between 2010 and 2020. Here is the complete list:
+
+1. **2010** - German Grand Prix (Hockenheimring, Germany)
+2. **2010** - Italian Grand Prix (Monza, Italy)
+3. **2011** - British Grand Prix (Silverstone, UK)
+4. **2012** - European Grand Prix (Valencia, Spain)
+5. **2012** - German Grand Prix (Hockenheimring, Germany)
+6. **2013** - Spanish Grand Prix (Barcelona-Catalunya, Spain)
+7. **2015** - Hungarian Grand Prix (Hungaroring, Hungary)
+8. **2017** - Monaco Grand Prix (Monaco)
+9. **2017** - Hungarian Grand Prix (Hungaroring, Hungary)
+10. **2018** - British Grand Prix (Silverstone, UK)
+11. **2018** - Belgian Grand Prix (Spa-Francorchamps, Belgium)
+12. **2019** - Belgian Grand Prix (Spa-Francorchamps, Belgium)
+13. **2019** - Italian Grand Prix (Monza, Italy)
+
+Ferrari had victories in Germany, Italy, UK, Spain, Hungary, Monaco, and Belgium during this period.
+
+Сравни Хэмилтона и Шумахера по подиумам
+
+Final Answer: Льюис Хэмилтон имеет 202 подиума, а Михаэль Шумахер — 155. Таким образом, у Хэмилтона больше подиумных финишей.
+
+Найди все случаи, когда новичок выиграл гонку
+
+I found several cases where drivers won races in their rookie season. Here are the most recent examples (limited to 10 results):
+
+1. **Lewis Hamilton** (2007) - Won 4 races in his rookie season:
+   - Canadian Grand Prix (June 10, 2007)
+   - United States Grand Prix (June 17, 2007)
+   - Hungarian Grand Prix (August 5, 2007)
+   - Japanese Grand Prix (September 30, 2007)
+
+2. **Juan Pablo Montoya** (2001) - Won the Italian Grand Prix (September 16, 2001) in his rookie season
+
+3. **Jacques Villeneuve** (1996) - Won 4 races in his rookie season:
+   - European Grand Prix (April 28, 1996)
+   - British Grand Prix (July 14, 1996)
+   - Hungarian Grand Prix (August 11, 1996)
+   - Portuguese Grand Prix (September 22, 1996)
+
+4. **Emerson Fittipaldi** (1970) - Won the United States Grand Prix (October 4, 1970) in his rookie season
+
+These drivers achieved race victories during their first Formula 1 season, which is quite remarkable. Lewis Hamilton holds the record for the most wins in a rookie season with 4 victories in 2007.
+
